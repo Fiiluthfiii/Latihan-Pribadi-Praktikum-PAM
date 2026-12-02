@@ -32,7 +32,8 @@ fun App() {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text("Hallo, Firman Luthfiansyah")
-            
+            Text("NIM : 124140044")
+            Text("Platform : ${getPlatform().name}")
             AnimatedVisibility(showContent) {
                 val greeting = remember { Greeting().greet() }
                 Column(
